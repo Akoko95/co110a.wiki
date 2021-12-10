@@ -1,4 +1,3 @@
-# Project 1
 ## [Circuit Edit](https://www.block.tw/bce/)
 
 ## Not
