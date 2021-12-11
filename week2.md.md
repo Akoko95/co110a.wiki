@@ -199,14 +199,16 @@ CHIP DMux8Way {
 ![DMux8Way](https://github.com/Akoko95/co110a/blob/master/photo/w2/DMux8Way.png)
 
 ## De Morgan's laws
-```
+```md
 (X+Y)' = (X'Y')
-```
+
 X | Y | X+Y | (X+Y)' | (X'Y')
 -----|--------
-0 | 
-0 | 
-
+0 | 1 | 1 | 1
+0 | 0 | 0 | 0
+0 | 1 | 0 | 0
+0 | 0 | 0 | 0
+```
 ![]()
 
 ## Seven-segment display
