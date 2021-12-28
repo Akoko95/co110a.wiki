@@ -16,7 +16,7 @@ if load[t] == 1:
 else:
     out[t+1] = out[t]
 ```
-![Bit]()
+![Bit](https://github.com/Akoko95/co110a/blob/master/photo/w5/Bit.png)
 
 ## Register
 ```
@@ -44,7 +44,7 @@ CHIP Register {
     Bit(in=in[15],load=load,out=out[15]);
 }
 ```
-![Register]()
+![Register](https://github.com/Akoko95/co110a/blob/master/photo/w5/Register.png)
 
 ## RAM8
 ```
@@ -68,4 +68,4 @@ CHIP RAM8 {
     Mux8Way16(a=oa,b=ob,c=oc,d=od,e=oe,f=of,g=og,h=oh,sel=address,out=out);
 }
 ```
-![RAM8]()
+![RAM8](https://github.com/Akoko95/co110a/blob/master/photo/w5/RAM8.png)
