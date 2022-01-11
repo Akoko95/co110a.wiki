@@ -1,4 +1,4 @@
-```html
+```md
 refer to nand2tetris & teacher
 ```
 ## RAM64
@@ -26,7 +26,7 @@ CHIP RAM64 {
 ![RAM64](https://github.com/Akoko95/co110a/blob/master/photo/w6/RAM64.png)
 
 ## RAM512
-```hdl
+```
 CHIP RAM512 {
     IN in[16], load, address[9];
     OUT out[16];
@@ -92,7 +92,7 @@ CHIP RAM16K {
 }
 ```
 ![RAM16K](https://github.com/Akoko95/co110a/blob/master/photo/w6/RAM16K.png)
-```html
+```md
 圖片裡的8修正為4
 ```
 
