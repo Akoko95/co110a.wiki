@@ -1,5 +1,5 @@
 ## Mult
-```
+```js
 @2	        //go to final answer box
 M=0	        //zero ans box
 
@@ -41,7 +41,7 @@ D;JGT	    //jump		    (why cant this be M;JGT?)
 [Mult]()
 
 ## Fill
-```
+```js
 (RESTART)
 @SCREEN
 D=A
