@@ -1,7 +1,7 @@
 ## [Circuit Edit](https://www.block.tw/bce/)
 
 ## Not
-```
+```js
 CHIP Not {
     IN in;
     OUT out;
@@ -14,7 +14,7 @@ CHIP Not {
 ![Not](https://github.com/Akoko95/co110a/blob/master/photo/w1/Not.png)
 
 ## And
-```
+```js
 CHIP And {
     IN a, b;
     OUT out;
@@ -28,7 +28,7 @@ CHIP And {
 ![And](https://github.com/Akoko95/co110a/blob/master/photo/w1/And.png)
 
 ## Or
-```
+```js
 CHIP Or {
     IN a, b;
     OUT out;
@@ -44,7 +44,7 @@ CHIP Or {
 ![Or](https://github.com/Akoko95/co110a/blob/master/photo/w1/Or.png)
 
 ## Xor
-```
+```js
 CHIP Xor {
     IN a, b;
     OUT out;
@@ -61,7 +61,7 @@ CHIP Xor {
 ![Xor](https://github.com/Akoko95/co110a/blob/master/photo/w1/Xor.png)
 
 ## Mux
-```
+```js
 CHIP Mux {
     IN a, b, sel;
     OUT out;
@@ -77,7 +77,7 @@ CHIP Mux {
 ![Mux](https://github.com/Akoko95/co110a/blob/master/photo/w1/Mux.png)
 
 ## DMux
-```
+```js
 CHIP DMux {
     IN in, sel;
     OUT a, b;
