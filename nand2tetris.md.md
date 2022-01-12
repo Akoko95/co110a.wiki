@@ -15,5 +15,3 @@
 [hw8](hw8.md)
 
 [hw9](hw9.md)
-
-[hw10](hw10.md)
