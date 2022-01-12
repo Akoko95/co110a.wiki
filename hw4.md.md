@@ -1,5 +1,5 @@
 ## ALU
-```
+```js
 CHIP ALU {
     IN  
         x[16], y[16],  // 16-bit inputs        
