@@ -1,5 +1,5 @@
 ## Not16
-```
+```js
 CHIP Not16 {
     IN in[16];
     OUT out[16];
@@ -27,7 +27,7 @@ CHIP Not16 {
 ![Not16](https://github.com/Akoko95/co110a/blob/master/photo/w2/Not16.png)
 
 ## And16
-```
+```js
 CHIP And16 {
     IN a[16], b[16];
     OUT out[16];
@@ -55,7 +55,7 @@ CHIP And16 {
 ![And16](https://github.com/Akoko95/co110a/blob/master/photo/w2/And16.png)
 
 ## Or16
-```
+```js
 CHIP Or16 {
     IN a[16], b[16];
     OUT out[16];
@@ -83,7 +83,7 @@ CHIP Or16 {
 ![Or16](https://github.com/Akoko95/co110a/blob/master/photo/w2/Or16.png)
 
 ## Mux16
-```
+```js
 CHIP Mux16 {
     IN a[16], b[16], sel;
     OUT out[16];
@@ -110,7 +110,7 @@ CHIP Mux16 {
 ![Mux16](https://github.com/Akoko95/co110a/blob/master/photo/w2/Mux16.png)
 
 ## Or8Way
-```
+```js
 CHIP Or8Way {
     IN in[8];
     OUT out;
@@ -129,7 +129,7 @@ CHIP Or8Way {
 ![Or8Way](https://github.com/Akoko95/co110a/blob/master/photo/w2/Or8Way.png)
 
 ## Mux4Way16
-```
+```js
 CHIP Mux4Way16 {
     IN a[16], b[16], c[16], d[16], sel[2];
     OUT out[16];
@@ -144,7 +144,7 @@ CHIP Mux4Way16 {
 ![Mux4Way16](https://github.com/Akoko95/co110a/blob/master/photo/w2/Mux4Way16.png)
 
 ## Mux8Way16
-```
+```js
 CHIP Mux8Way16 {
     IN a[16], b[16], c[16], d[16],
        e[16], f[16], g[16], h[16],
@@ -165,7 +165,7 @@ CHIP Mux8Way16 {
 ![Mux8Way16](https://github.com/Akoko95/co110a/blob/master/photo/w2/Mux8Way16.png)
 
 ## DMux4Way
-```
+```js
 CHIP DMux4Way {
     IN in, sel[2];
     OUT a, b, c, d;
@@ -180,7 +180,7 @@ CHIP DMux4Way {
 ![DMux4Way](https://github.com/Akoko95/co110a/blob/master/photo/w2/DMux4Way.png)
 
 ## DMux8Way
-```
+```js
 CHIP DMux8Way {
     IN in, sel[3];
     OUT a, b, c, d, e, f, g, h;
@@ -199,7 +199,7 @@ CHIP DMux8Way {
 ![DMux8Way](https://github.com/Akoko95/co110a/blob/master/photo/w2/DMux8Way.png)
 
 ## De Morgan's laws
-```
+```js
 (X+Y)' = (X'Y')
 ```
 X   |Y   |X+Y   |(X+Y)'|X'  |Y'  |(X'Y')
