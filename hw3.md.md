@@ -1,5 +1,5 @@
 ## HalfAdder
-```
+```js
 CHIP HalfAdder {
     IN a, b;    // 1-bit inputs
     OUT sum,    // Right bit of a + b 
@@ -14,7 +14,7 @@ CHIP HalfAdder {
 ![HalfAdder](https://github.com/Akoko95/co110a/blob/master/photo/w3/HalfAdder.png)
 
 ## FullAdder
-```
+```js
 CHIP FullAdder {
     IN a, b, c;  // 1-bit inputs
     OUT sum,     // Right bit of a + b + c
@@ -30,7 +30,7 @@ CHIP FullAdder {
 ![FullAdder](https://github.com/Akoko95/co110a/blob/master/photo/w3/FullAdder.png)
 
 ## Add16
-```
+```js
 CHIP Add16 {
     IN a[16], b[16];
     OUT out[16];
@@ -59,7 +59,7 @@ CHIP Add16 {
 ![Add16](https://github.com/Akoko95/co110a/blob/master/photo/w3/Add16.png)
 
 ## Inc16
-```
+```js
 CHIP Inc16 {
     IN in[16];
     OUT out[16];
