@@ -1,19 +1,19 @@
-[week1](week1.md)
+[hw1](hw1.md)
 
-[week2](week2.md)
+[hw2](hw2.md)
 
-[week3](week3.md)
+[hw3](hw3.md)
 
-[week4](week4.md)
+[hw4](hw4.md)
 
-[week5](week5.md)
+[hw5](hw5.md)
 
-[week6](week6.md)
+[hw6](hw6.md)
 
-[week7](week7.md)
+[hw7](hw7.md)
 
-[week8](week8.md)
+[hw8](hw8.md)
 
-[week9](week9.md)
+[hw9](hw9.md)
 
-[week10](week10.md)
+[hw10](hw10.md)
