@@ -1,5 +1,5 @@
 ## Bit
-```
+```js
 CHIP Bit {
     IN in, load;
     OUT out;
@@ -19,7 +19,7 @@ else:
 ![Bit](https://github.com/Akoko95/co110a/blob/master/photo/w5/Bit.png)
 
 ## Register
-```
+```js
 CHIP Register {
     IN in[16], load;
     OUT out[16];
@@ -47,7 +47,7 @@ CHIP Register {
 ![Register](https://github.com/Akoko95/co110a/blob/master/photo/w5/Register.png)
 
 ## RAM8
-```
+```js
 CHIP RAM8 {
     IN in[16], load, address[3];
     OUT out[16];
