@@ -1,8 +1,8 @@
-```md
+```js
 refer to nand2tetris & teacher
 ```
 ## RAM64
-```
+```js
 CHIP RAM64 {
     IN in[16], load, address[6];
     OUT out[16];
@@ -26,7 +26,7 @@ CHIP RAM64 {
 ![RAM64](https://github.com/Akoko95/co110a/blob/master/photo/w6/RAM64.png)
 
 ## RAM512
-```
+```js
 CHIP RAM512 {
     IN in[16], load, address[9];
     OUT out[16];
@@ -50,7 +50,7 @@ CHIP RAM512 {
 ![RAM512](https://github.com/Akoko95/co110a/blob/master/photo/w6/RAM512.png)
 
 ## RAM4K
-```
+```js
 CHIP RAM4K {
     IN in[16], load, address[12];
     OUT out[16];
@@ -74,7 +74,7 @@ CHIP RAM4K {
 ![RAM4K](https://github.com/Akoko95/co110a/blob/master/photo/w6/RAM4K.png)
 
 ## RAM16K
-```
+```js
 CHIP RAM16K {
     IN in[16], load, address[14];
     OUT out[16];
@@ -97,7 +97,7 @@ CHIP RAM16K {
 ```
 
 ## PC
-```
+```js
 CHIP PC {
     IN in[16],load,inc,reset;
     OUT out[16];
