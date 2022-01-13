@@ -1,12 +1,12 @@
 ## Mult
 ```js
-@2	      //go to final answer box
-M=0	      //zero ans box
+@2	     //go to final answer box
+M=0	     //zero ans box
 
 @0
 D=M
 @END
-D;JEQ	      //if one product is zero
+D;JEQ	     //if one product is zero
 
 @1
 D=M
