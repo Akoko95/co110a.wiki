@@ -13,6 +13,13 @@ instruction[ 6..11 ]   → no.f.ny.zy.nx.zx
 instruction[ 15 ] == 0 → A instruction
                   == 1 → C instruction
 ```
+
+### CPU Abstraction
+
+>from nand2tetris
+
+![HackInstruction](https://github.com/Akoko95/co110a/blob/master/photo/w8/CPU.jpg)
+
 ### Chip
 ```js
 CHIP CPU {
