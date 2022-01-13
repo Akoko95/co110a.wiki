@@ -18,7 +18,13 @@ instruction[ 15 ] == 0 → A instruction
 
 >from nand2tetris
 
-![HackInstruction](https://github.com/Akoko95/co110a/blob/master/photo/w8/CPU.jpg)
+![HackInstruction](https://github.com/Akoko95/co110a/blob/master/photo/w8/CPU_A.jpg)
+
+### CPU Implementation
+
+>from nand2tetris
+
+![HackInstruction](https://github.com/Akoko95/co110a/blob/master/photo/w8/CPU_I.jpg)
 
 ### Chip
 ```js
