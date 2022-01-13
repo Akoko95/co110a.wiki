@@ -1,5 +1,3 @@
-## [Circuit Edit](https://www.block.tw/bce/)
-
 ## Not
 ```js
 CHIP Not {
