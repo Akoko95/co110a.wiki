@@ -38,7 +38,7 @@ D;JGT	    //jump		    (why cant this be M;JGT?)
 @END
 0;JMP	    //forever loop
 ```
-[Mult]()
+![Mult]()
 
 ## Fill
 ```js
@@ -95,4 +95,16 @@ D;JGT	    //if A = 0 exit as the whole Screen is Black
 @RESTART
 0;JMP
 ```
-[Fill]()
+![Fill]()
+
+
+> Jump
+```js
+D;JGT   if D >  0 jump
+D;JGE   if D >= 0 jump
+D;JLT   if D <  0 jump
+D;JLE   if D <= 0 jump
+D;JEQ   if D =  0 jump
+D;JNE   if D != 0 jump
+0;JMP   jump
+```
